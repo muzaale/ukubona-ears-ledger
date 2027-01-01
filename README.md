@@ -1,6 +1,6 @@
 # The Ukubona ledger: noise, smoke and other trouble in Uganda
 
-Reports come from https://ukubona-llc.github.io/ears/. A person checks each one before it's added.
+Reports come from https://ukubona-llc.github.io/ears/. Air reports hold only choices from a list, so they go in at once and are marked `unchecked`. A person checks every other kind before it's added.
 
 `ledger.ndjson` holds one event a line. Lines are only added. Each carries the fingerprint (`hash`) of itself and of the line before (`prev`), so a quiet edit shows.
 
